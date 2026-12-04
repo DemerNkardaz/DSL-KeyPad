@@ -1,6 +1,6 @@
-﻿$ver = "0.1.7.5"
+﻿$ver = "0.1.7.6"
 $preRelease = "False"
-$title = "DSL KeyPad@0.1.7.5 β"
+$title = "DSL KeyPad@0.1.7.6 β"
 $message =@"
 &#128230;&emsp14;Automatically created/updated via build process in workflow.<br>
 
@@ -14,7 +14,7 @@ $message =@"
 		<tr>
 			<td><b>Version</b></td>
 			<td>
-				&#128229;&emsp14;<a href="https://github.com/DemerNkardaz/DSL-KeyPad/releases/download/0.1.7.5/DSL-KeyPad-0.1.7.5.zip">0.1.7.5</a>
+				&#128229;&emsp14;<a href="https://github.com/DemerNkardaz/DSL-KeyPad/releases/download/0.1.7.6/DSL-KeyPad-0.1.7.6.zip">0.1.7.6</a>
 			</td>
 		</tr>
 		<tr>
@@ -82,10 +82,10 @@ $message =@"
 		</tr>
 </table>
 
-**Versions compare** [0.1.7.4&ensp;>>>&ensp;0.1.7.5](https://github.com/DemerNkardaz/DSL-KeyPad/compare/0.1.7.4...0.1.7.5#files_bucket) | [Changelog](https://github.com/DemerNkardaz/DSL-KeyPad/tree/main/CHANGELOG.md) | [Features Kanban](https://github.com/users/DemerNkardaz/projects/2) | [Customization Stuff](https://github.com/DemerNkardaz/DSL-KeyPad-Customization-Stuff) | [Docs](https://demernkardaz.github.io/DSL-KeyPad-Docs)
+**Versions compare** [0.1.7.5&ensp;>>>&ensp;0.1.7.6](https://github.com/DemerNkardaz/DSL-KeyPad/compare/0.1.7.4...0.1.7.6#files_bucket) | [Changelog](https://github.com/DemerNkardaz/DSL-KeyPad/tree/main/CHANGELOG.md) | [Features Kanban](https://github.com/users/DemerNkardaz/projects/2) | [Customization Stuff](https://github.com/DemerNkardaz/DSL-KeyPad-Customization-Stuff) | [Docs](https://demernkardaz.github.io/DSL-KeyPad-Docs)
 
 [Yalla Nkardaz’s custom files](https://github.com/DemerNkardaz/DSL-KeyPad-Custom-Files) repository for DSL KeyPad.
-<br>[![Downloads GitHub](https://img.shields.io/github/downloads/DemerNkardaz/DSL-KeyPad/DSL-KeyPad-0.1.7.5.zip?logo=github&color=yellow)](https://github.com/DemerNkardaz/DSL-KeyPad/releases/tag/0.1.7.5) [![Downloads SourceForge](https://img.shields.io/sourceforge/dt/dsl-keypad/0.1.7.5?logo=sourceforge&color=yellow)](https://sourceforge.net/projects/dsl-keypad/files/0.1.7.5/)
+<br>[![Downloads GitHub](https://img.shields.io/github/downloads/DemerNkardaz/DSL-KeyPad/DSL-KeyPad-0.1.7.6.zip?logo=github&color=yellow)](https://github.com/DemerNkardaz/DSL-KeyPad/releases/tag/0.1.7.6) [![Downloads SourceForge](https://img.shields.io/sourceforge/dt/dsl-keypad/0.1.7.6?logo=sourceforge&color=yellow)](https://sourceforge.net/projects/dsl-keypad/files/0.1.7.6/)
 "@
 
 Write-Host "Version: $ver"

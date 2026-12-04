@@ -1,3 +1,7 @@
+### ⚠️ The project is no longer maintained and its new successor is **[Lampadion](https://github.com/Lampadion)** (Rust rework of DSL KeyPad ideas).
+
+<br>
+
 <p align="center">
 	<a href="https://github.com/DemerNkardaz/DSL-KeyPad"><img src="https://custom-icon-badges.herokuapp.com/badge/GitHub-[Main]-eeeeee?logoColor=eeeeee&style=for-the-badge&logo=github&labelColor=363B40" alt="GitHub"/></a>
 	<a href="https://sourceforge.net/projects/dsl-keypad/"><img src="https://custom-icon-badges.herokuapp.com/badge/Source-Forge-f76300?logoColor=f76300&style=for-the-badge&logo=sourceforge&labelColor=363B40" alt="SourceForge"/></a>
