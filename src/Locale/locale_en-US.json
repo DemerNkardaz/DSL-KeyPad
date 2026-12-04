@@ -143,7 +143,9 @@
 			"about": {
 				"author_name": "Yalla Nkardaz",
 				"repository_url": "https://github.com/DemerNkardaz/DSL-KeyPad",
-				"description": "Version: {}\n\nA tool for simplified access to a wide range of Unicode symbols. Allows you to input them directly from the keyboard using various methods, including keyboard bindings and “compose mode.”\n\nExpands multilingual writing capabilities, requiring only English and Russian keyboard layouts to be present in the system.",
+				"successor_url": "https://github.com/Lampadion",
+				"successor_text": "“Lampadion” GitHub",
+				"description": "Version: {}\n\nA tool for simplified access to a wide range of Unicode symbols. Allows you to input them directly from the keyboard using various methods, including keyboard bindings and “compose mode.”\n\nExpands multilingual writing capabilities, requiring only English and Russian keyboard layouts to be present in the system.\n\n⚠️ The project remains unmaintained as development has begun on a long-planned direct successor written in Rust. The new version will be named Lampadion and will be completely decoupled from AHK, providing better capabilities and an improved user experience. Thank you to all users of my tool for your time and attention. You can continue using DSL KeyPad as usual until Lampadion is released. See the Changelog for details.",
 				"library_count": "Characters: {} / {} Glyph variations\nTotal combinations: {}\nHotkeys: {}\nRecipes: {} / {} unique\nCustom recipes: {} / {} unique"
 			},
 			"options": {

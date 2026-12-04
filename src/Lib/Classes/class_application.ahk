@@ -126,7 +126,7 @@ Class App {
 	}
 
 	static Ver(includedFields := ["major", "minor", "patch"], output := "") {
-		static version := ["major", 0, "minor", 1, "patch", 7, "hotfix", 5,
+		static version := ["major", 0, "minor", 1, "patch", 7, "hotfix", 6,
 			"postfix", "", "pre-release", False]
 
 		if includedFields is String {

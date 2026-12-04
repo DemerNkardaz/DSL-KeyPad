@@ -155,6 +155,8 @@ Class AboutPanel {
 
 		local aboutDescription := aboutWindow.AddText(Format("vAboutDescription BackgroundWhite x{} y{} w{} h{}", this.aboutDescriptionX, this.aboutDescriptionY, this.aboutDescriptionW, this.aboutDescriptionH), Locale.ReadInject("gui.about.description", [App.Ver("+hotfix+postfix") " " App.Title(["status"])]))
 
+		local successorOrgLink := aboutWindow.AddText(Format("vSuccessorOrgLink BackgroundWhite  x{} y{} w{} h{} c5088c8 Center", this.aboutDescriptionX, this.aboutChrCountY - 25.5, this.aboutDescriptionW, this.aboutRepoLinkH), Locale.Read("gui.about.successor_text"))
+
 		local aboutChrCount := aboutWindow.AddText(Format("vAboutChrCount BackgroundWhite x{} y{} w{} h{}", this.aboutChrCountX, this.aboutChrCountY, this.aboutChrCountW, this.aboutChrCountH), chrCount)
 
 		local aboutSampleWords := aboutWindow.AddGroupBox(Format("vAboutSampleWords BackgroundWhite x{} y{} w{} h{}", this.aboutSampleWordsX, this.aboutSampleWordsY, this.aboutSampleWordsW, this.aboutSampleWordsH))
@@ -171,6 +173,9 @@ Class AboutPanel {
 		aboutSampleWordsContent.SetFont("s11 c555555", this.fontFamily)
 
 		aboutRepoLink.OnEvent("Click", (*) => Run(Locale.Read("gui.about.repository_url")))
+
+		successorOrgLink.SetFont("s11", this.fontFamily)
+		successorOrgLink.OnEvent("Click", (*) => Run(Locale.Read("gui.about.successor_url")))
 		return aboutWindow
 	}
 

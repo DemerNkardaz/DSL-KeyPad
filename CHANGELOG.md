@@ -4,9 +4,26 @@
 <details open lang="en">
 <summary>English</summary>
 
+### [Successor — 2026–2027](https://github.com/Lampadion)
+  
+- LAMPADION
+- Direct development of DSL KeyPad’s successor in Rust has begun. The new project is named Lampadion (Λαμπάδῐον, “small torch”) and features a slightly updated icon: the lowercase Greek lambda “λ” has been replaced with the uppercase Greek lambda “Λ”.
+- Lampadion will offer significantly more features and conveniences compared to DSL KeyPad, including plans for a built-in full Unicode character map alongside the curated library.
+- Planned platforms: Windows and Linux, with macOS support under consideration.
+- The GUI is built on Dioxus 0.7 Desktop, with future plans to migrate to Dioxus 0.8 Native using the Blitz renderer. This enables a declarative UI approach with HTML-like markup and SCSS styling without requiring TS/JS, ensuring cross-platform compatibility and component reusability—for example, embedding an interactive demo of the application directly into a website.
+- Data: Rusty Object Notation (RON) replaces JSON, alongside the rkyv crate for zero-copy (de)serialization. Release builds will embed data directly into the executable in the binary .rkyv format, significantly speeding up initialization and data processing compared to DSL KeyPad. Modders will still be able to add their own data in raw .ron format or build custom .rkyv data bundles.
+- More efficient data model: Implementing data in RON also allowed for a thorough rethinking of the entry concept, making it more expressive and functional while improving readability and compactness.
+- Localization: Project Fluent (FTL) replaces JSON. Switching to Fluent noticeably simplifies localization logic and reduces related boilerplate code while offering greater capabilities than DSL KeyPad.
+- Modding changes: Support for Rune scripts with a fixed (yet updatable) application API will be introduced for mods. Several processes will be automated—for example, loading character bundles, which will no longer need to be manually registered through a mod's main script. Modders will be able to compile logic into bytecode, serialize data into binary .rkyv, and package the entire mod into a container.
+- The curated character library will continue to expand, and Rust's performance makes it feasible to consider supporting massive sets such as Egyptian Hieroglyphs or Sumero-Akkadian Cuneiform.
+- The project is in its early stages of development; as of December 2026, the project architecture and concepts for key application components are being designed.
+- The first release is scheduled for 2027.
+
+---
+
 ### [Reforging — Future](https://github.com/DemerNkardaz/DSL-KeyPad)
   
-- A long-planned project to rewrite DSL KeyPad in Rust has finally begun. This will take some time and will include the development of own language intended for storing dynamic data and implementing a mod system within DSL KeyPad. There will most likely be no major updates to the AHK version. 
+- A long-planned project to rewrite DSL KeyPad in Rust has finally begun. This will take some time and will include the development of own language(strikethrough) intended for storing dynamic data and implementing a mod system within DSL KeyPad(Now this will be done by Rusty Object Notation + Rune). There will most likely be no major updates to the AHK version. 
 - The Rust version will be more performant; the interface is planned to use web technologies for greater flexibility and broader capabilities, with support for Linux systems and expanded symbol data accessible directly from the interface.
 
 
@@ -248,9 +265,26 @@
 <details open lang="ru">
 <summary>Русский</summary>
 
+### [Преемник — 2026–2027](https://github.com/Lampadion)
+
+- ЛАМПАДИОН
+- Начата непосредственная разработка преемника DSL KeyPad на языке Rust. Новый проект получил название Лампадион, «факелок» (Λαμπάδῐον), и слегка отличную иконку: теперь вместо строчной греческой лямбды «λ» → прописная греческая лямбда «Λ».
+- Лампадион получит куда больше возможностей и удобств по сравнению с DSL KeyPad, например, планируется реализация встроенной полной карты символов Юникода помимо курируемой библиотеки.
+- Планируемые платформы: Windows и Linux, рассматривается возможность поддержки и macOS.
+- Графический интерфейс строится на основе Dioxus 0.7 Desktop, но в будущем планируется переход на Dioxus 0.8 Native с рендерером Blitz. Это позволит использовать декларативный подход к построению интерфейсов, HTML-подобную разметку и SCSS для стилизации без необходимости в TS/JS, обеспечивая кроссплатформенность и переиспользуемость компонентов, например, для встраивания демонстрационного интерфейса приложения непосредственно в веб-сайт.
+- Данные: Rusty Object Notation (RON) заменил формат JSON, также для данных будет применяться крейт rkyv для zero-copy (де-)сериализации, а данные релизных сборок будут встроены в бинарном формате .rkyv прямо в исполняемый файл. Это позволит существенно ускорить инициализацию и обработку данных по сравнению с DSL KeyPad. Мододелы по-прежнему смогут добавлять свои данные в «сыром виде» через .ron или даже создавать свои .rkyv бандлы данных.
+- Более эффективная модель данных: реализация данных в RON также позволила достаточно хорошо переосмыслить концепцию записей, сделав её выразительнее и функциональнее, повысив читаемость и сделав местами компактнее.
+- Локализация: Project Fluent (FTL) заменил формат JSON. Переход на Fluent  позволит заметно облегчить логику локализации и уменьшить объём связанного кода, получив при этом больше возможностей, чем есть у DSL KeyPad.
+- Изменения для моддинга: Для модов будет внедрена поддержка Rune-скриптов с фиксированным (но обновляемым) API взаимодействия с приложением. Некоторые вещи станут автоматизированными, например, загрузка бандлов символов — их больше не придётся регистрировать через главный скрипт мода вручную. Мододелы получат возможность компилировать логику в байткод, сериализации данных в бинарный .rkyv, а сам мод поместить в контейнер.
+- Курируемая библиотека символов будет только расширяться, а производительность Rust позволит рассматривать возможность поддержки крупных наборов, например, Древнеегипетских иероглифов или Шумеро-аккадской клинописи.
+- Проект находится на ранней стадии разработки, по состоянию на декабрь 2026 года разрабатывается структура проекта и концепты ключевых элементов приложения.
+- Первый релиз намечается на 2027-й год.
+
+---
+
 ### [Перековка — Будущее](https://github.com/DemerNkardaz/DSL-KeyPad)
 
-- Начат давно запланированный проект по переписи DSL KeyPad  на языке Rust. Это займёт какое-то время, включая разработку собственного языка, который будет использоваться для хранения динамических данных и реализации системы модов в DSL KeyPad. Скорее всего больших обновлений AHK-версии не последует.
+- Начат давно запланированный проект по переписи DSL KeyPad  на языке Rust. Это займёт какое-то время, включая разработку собственного языка(зачёркнуто), который будет использоваться для хранения динамических данных и реализации системы модов в DSL KeyPad(теперь это будет выполнять Rusty Object Notation + Rune). Скорее всего больших обновлений AHK-версии не последует.
 - Версия на Rust будет производительнее, планируется использование веб-технологий в интерфейсе для гибкости и больших возможностей, поддержка Linux систем, расширение данных о символах, доступных напрямую из интерфейса.
 
 
